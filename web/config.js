@@ -1,3 +1,3 @@
 window.APP_CONFIG = {
-  apiUrl: "PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE"
+  apiUrl: "https://script.google.com/macros/s/AKfycbynSDnbuvQxX-qAtwsGiNC4s5POSoixouday2YUSWWCe2gSXXz1a7MWsLZKm7HEdv0/exec"
 };
