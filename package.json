@@ -1,0 +1,13 @@
+{
+  "name": "leave-management",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "lint": "node --check web/app.js && node --check web/api.js && node --check web/dom.js && node scripts/check-syntax.mjs",
+    "build": "rm -rf dist && mkdir dist && cp web/index.html web/style.css web/app.js web/api.js web/dom.js web/config.js dist/"
+  },
+  "devDependencies": {
+    "vitest": "3.2.7"
+  }
+}
