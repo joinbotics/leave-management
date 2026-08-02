@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f5f9;
+  color: #0f172a;
+  font: 16px system-ui, sans-serif;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.card {
+  margin: 1rem 0;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 2px 8px #0f172a12;
+}
+
+.login-card {
+  max-width: 420px;
+  margin: 8vh auto;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.grid > * {
+  min-width: 0;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.page-header {
+  justify-content: space-between;
+}
+
+.field {
+  display: block;
+  margin: 0.7rem 0;
+}
+
+.field span {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input,
+select,
+textarea,
+button {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0.65rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.5rem;
+  font: inherit;
+}
+
+button {
+  width: auto;
+  border: 0;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+.balance-value {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 1.75rem;
+}
+
+.muted {
+  color: #64748b;
+}
+
+.danger {
+  color: #b91c1c;
+}
+
+.warning {
+  color: #92400e;
+  font-weight: 600;
+}
+
+.message {
+  min-height: 1.4rem;
+}
+
+.filters {
+  margin-top: 2rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+th,
+td {
+  padding: 0.65rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  vertical-align: top;
+}
+
+@media (max-width: 600px) {
+  main {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .page-header {
+    align-items: flex-start;
+  }
+
+  .page-header > div {
+    min-width: 0;
+    max-width: calc(100% - 7rem);
+  }
+
+  .page-header h1 {
+    overflow-wrap: anywhere;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 1rem;
+  }
+}
